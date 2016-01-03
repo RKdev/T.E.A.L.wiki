@@ -1,1 +1,1 @@
-![](https://github.com/RKdev/T.E.A.L/blob/master/doc/T.E.A.L_ui.png)
+![](https://github.com/RKdev/T.E.A.L/blob/master/docs/T.E.A.L_ui.png)
